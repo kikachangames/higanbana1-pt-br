@@ -29,7 +29,6 @@
 <p>01 de maio de 2024.</p>
 <br/>
 
-<h3>Imagens</h3>
 <img src="https://kikachangames.github.io/higanbana1-pt-br/higanbana0.png">
 <p>Menu principal</p>
 <br/>
