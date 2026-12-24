@@ -60,14 +60,14 @@
 <img src="https://kikachangames.github.io/air/manolo.png" align="left" width="180" alt="Manolo-chan">
 <h3>Manolo-chan</h3>
 <p>Tradução.<br/>
-    Edição de imagens.<br/>
-    Programação.</p>
+Edição de imagens.<br/>
+Programação.</p>
 <br clear="left">
 
 <img src="https://kikachangames.github.io/higanbana2/0mateus.png" align="left" width="180" alt="0Mateus">
 <h3>0Mateus</h3>
 <p>Revisão.<br/>
-    Quality Check.</p>
+Quality Check.</p>
 <br clear="left">
 <br/>
 
