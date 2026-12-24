@@ -60,14 +60,17 @@
 
 <img src="https://kikachangames.github.io/air/manolo.png" align="left" width="180" alt="Manolo-chan">
 <h3>Manolo-chan</h3>
-<p>Tradução, edição de imagens e programação</p>
+<p>Tradução.<br/>
+    Edição de imagens.<br/>
+    Programação.</p>
 <br clear="left">
 
 <img src="https://kikachangames.github.io/higanbana2/0mateus.png" align="left" width="180" alt="0Mateus">
 <h3>0Mateus</h3>
-<p>Revisão e Quality Check</p>
+<p>Revisão.<br/>
+    Quality Check.</p>
 <br clear="left">
-
+<br/>
 
 <h3>Agradecimentos</h3>
 <p>Kyougaru e Marshmelio (Android port)</p>
