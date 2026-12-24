@@ -57,24 +57,16 @@
 <br/>
 
 <h3>Equipe</h3>
-<div>
-<div style="display:inline-block;vertical-align:top;">
-<img src="https://kikachangames.github.io/air/manolo.png">
-</div>
-<div style="display:inline-block;">
-<h3>Manolo-chan</h3>
-  <p>Tradução, edição de imagens e programação</p>
-</div>
-  <br/>
 
-<div style="display:inline-block;vertical-align:top;">
-<img src="https://kikachangames.github.io/higanbana2/0mateus.png">
-</div>
-<div style="display:inline-block;">
-  <h3>0Mateus</h3>
-    <p>Revisão e Quality Check</p>
-</div>
-<br/>
+<img src="https://kikachangames.github.io/air/manolo.png" align="left" width="180" alt="Manolo-chan">
+<h3>Manolo-chan</h3>
+<p>Tradução, edição de imagens e programação</p>
+<br clear="left">
+
+<img src="https://kikachangames.github.io/higanbana2/0mateus.png" align="left" width="180" alt="0Mateus">
+<h3>0Mateus</h3>
+<p>Revisão e Quality Check</p>
+<br clear="left">
 
 
 <h3>Agradecimentos</h3>
@@ -97,6 +89,6 @@ Clique no botão abaixo para fazer o download.</p>
 
 
 <hr>
-<p><small>Última atualização: 08/01/2025.</small></p>
+<p><small>Última atualização: 24/12/2026.</small></p>
 <p><small>Kikachan Games (Desde 2024) <a href="https://kikachangames.github.io/projetos/">Projetos</a> - <a href="https://twitter.com/kikachangames/" target="_blank">X</a> - <a href="https://discord.gg/jsm8yKtu2E" target="_blank">Discord</a> - <a href="https://kikachan-games.itch.io/" target="_blank">Itch</a></small></p>
 
