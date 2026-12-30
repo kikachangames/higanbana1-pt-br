@@ -1,0 +1,31 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Tradução,Trebuchet MS,25,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0.5,2,30,30,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.15,0:00:24.36,Tradução,,0,0,0,,Enquanto conto as noites que nunca terminam
+Dialogue: 0,0:00:24.36,0:00:29.05,Tradução,,0,0,0,,Continuo relembrando os acontecimentos do passado
+Dialogue: 0,0:00:29.05,0:00:33.84,Tradução,,0,0,0,,Dentro dos meus sonhos recorrentes
+Dialogue: 0,0:00:33.84,0:00:39.00,Tradução,,0,0,0,,A sua silhueta desaparece
+Dialogue: 0,0:00:39.00,0:00:43.32,Tradução,,0,0,0,,Os últimos desejos transbordam
+Dialogue: 0,0:00:43.32,0:00:48.25,Tradução,,0,0,0,,Em meio a arrependimentos que nunca se esgotam
+Dialogue: 0,0:00:48.25,0:00:53.32,Tradução,,0,0,0,,Sem poder atravessar para o outro lado do rio
+Dialogue: 0,0:00:53.32,0:00:58.53,Tradução,,0,0,0,,Como uma flor tola, irei cair
+Dialogue: 0,0:00:58.53,0:01:03.00,Tradução,,0,0,0,,Mesmo envolta na escuridão eterna...
+Dialogue: 0,0:01:03.00,0:01:07.07,Tradução,,0,0,0,,Mesmo que o frio só me deixe me debater...
+Dialogue: 0,0:01:07.07,0:01:09.57,Tradução,,0,0,0,,Não murche...
+Dialogue: 0,0:01:09.57,0:01:16.79,Tradução,,0,0,0,,Permaneceremos lindas para sempre...
+Dialogue: 0,0:01:16.80,0:01:21.56,Tradução,,0,0,0,,Dançaremos sob milhares de luas
+Dialogue: 0,0:01:21.56,0:01:26.82,Tradução,,0,0,0,,Como se arrancássemos os olhos que não podem mais se abrir
+Dialogue: 0,0:01:26.82,0:01:31.40,Tradução,,0,0,0,,Balançando lentamente, eu a convidarei
+Dialogue: 0,0:01:31.40,0:01:38.78,Tradução,,0,0,0,,Quem será que vai cair e rir...?
